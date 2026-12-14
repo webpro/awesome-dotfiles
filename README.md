@@ -123,6 +123,7 @@ scripts to manage dotfiles and plugins.
 - [themer][71] - Manage and generate themes across your development tools from within your dotfiles.
 - [toml-bombadil][72] - Templatize and manage your dotfiles.
 - [Tuckr][73] - Cross-platform, Stow-style dotfile manager with groups, hooks, and deployment validation.
+- [ubuntu-dev-workstation-kit](https://github.com/hippo0913/ubuntu-dev-workstation-kit) - Modular Ubuntu 22.04/24.04 LTS developer workstation toolkit with `--dry-run`, `--only`, and `--restore` rollback for GNOME, Vim 9, tmux, and fontconfig.
 - [xdg-ninja][74] - A shell script which checks your $HOME for unwanted files and directories.
 - [yadm][75] - Tool for managing a collection of files across multiple computers, using a shared Git repository and some
   additional features.
