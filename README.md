@@ -145,6 +145,7 @@ scripts to manage dotfiles and plugins.
 
 - [Awesome Dev Env][84] - Curated list of awesome tools, resources and workflow tips making an awesome development
   environment.
+- [Awesome Dev Tools][116] - Curated list of command-line, Git, API, database and container tools.
 - [Awesome Fish][85] - Curated list of packages, prompts, and resources for the fish shell.
 - [Awesome Shell][86] - Curated list of awesome command-line frameworks, toolkits, guides and gizmos.
 - [Awesome Sysadmin][87] - A curated list of amazingly awesome open source sysadmin resources.
@@ -297,3 +298,4 @@ work.
 [113]: https://creativecommons.org/publicdomain/zero/1.0/
 [114]: https://licensebuttons.net/p/zero/1.0/88x31.png
 [115]: https://www.webpro.nl
+[116]: https://github.com/open-lists/awesome-dev-tools
