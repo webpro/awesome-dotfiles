@@ -78,6 +78,7 @@ scripts to manage dotfiles and plugins.
 | [Luke's voidrice][45]      | My dotfiles (deployed by LARBS)                                                                                     | Zsh, vim/nvim, zsf                                                                                                                               |
 | [2KAbhishek's dots2k][46]  | Passionately crafted, extensible dotfiles with multi platform support                                               | CLI tools at core, with extensions for different platforms (windows/mac/android), editors and window managers                                    |
 | [Zim][47]                  | Modular, customizable, and blazing fast Zsh framework                                                               | Zim is a Zsh configuration framework that bundles a plugin manager, useful modules, and a wide variety of themes, without compromising on speed. |
+| [My Perfect ZSH][116]      | Fast, private, reversible Linux-first Zsh setup with pinned modules and smart two-stage Tab.                        | Smart Tab, Atuin, fzf-tab, Powerlevel10k, zoxide, restore points, pinned dependencies, signed releases, Linux packages.                          |
 
 ### Fish
 
@@ -297,3 +298,4 @@ work.
 [113]: https://creativecommons.org/publicdomain/zero/1.0/
 [114]: https://licensebuttons.net/p/zero/1.0/88x31.png
 [115]: https://www.webpro.nl
+[116]: https://github.com/GFardad/my-perfect-zsh
